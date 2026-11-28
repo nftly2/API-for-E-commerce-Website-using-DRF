@@ -1,0 +1,57 @@
+[
+{
+  "model": "shop.category",
+  "pk": 1,
+  "fields": {
+    "name": "Electronics"
+  }
+},
+{
+  "model": "shop.product",
+  "pk": 1,
+  "fields": {
+    "name": "Bluetooth Speaker",
+    "description": "Portable waterproof speaker with 12 hours of playtime.",
+    "price": "1599.00",
+    "stock": 35,
+    "category": 1,
+    "created_at": "2026-11-23T06:32:02.511Z"
+  }
+},
+{
+  "model": "shop.product",
+  "pk": 2,
+  "fields": {
+    "name": "Power Bank 20000mAh",
+    "description": "Dual USB fast-charging power bank.",
+    "price": "1199.00",
+    "stock": 60,
+    "category": 1,
+    "created_at": "2026-11-23T06:32:02.518Z"
+  }
+},
+{
+  "model": "shop.product",
+  "pk": 3,
+  "fields": {
+    "name": "Smartwatch",
+    "description": "Fitness tracker with heart rate and sleep monitoring.",
+    "price": "2499.00",
+    "stock": 25,
+    "category": 1,
+    "created_at": "2026-11-23T06:32:02.526Z"
+  }
+},
+{
+  "model": "shop.product",
+  "pk": 4,
+  "fields": {
+    "name": "USB-C Fast Charger",
+    "description": "30W wall charger with a USB-C port.",
+    "price": "599.00",
+    "stock": 80,
+    "category": 1,
+    "created_at": "2026-11-23T06:32:02.532Z"
+  }
+}
+]
