@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-u3v2fcv0q%%of)jm8_49&j&82j5gl4&2g1oie(gmuhk=&hekd&
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ["YOURUSERNAME.pythonanywhere.com", "127.0.0.1", "localhost"]
+ALLOWED_HOSTS = ["API-for-E-commerce-Website-using-DRF.onrender.com", "127.0.0.1", "localhost"]
 
 
 # Application definition
@@ -38,11 +38,13 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'rest_framework',
+    'django_filters',
     'shop',
 ]
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
+    'whitenoise.middleware.WhiteNoiseMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.common.CommonMiddleware',
     'django.middleware.csrf.CsrfViewMiddleware',
